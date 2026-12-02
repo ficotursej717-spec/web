@@ -1,5 +1,55 @@
 [
     {
+        "id": "conv-2026-01319",
+        "numero": "2026/01319",
+        "titulo": "Relación de Convenios aprobados, ratificados y suscritos con organismos/empresas para la realización de prácticas tuteladas del alumnado universitario",
+        "descripcion": "Relación de Convenios aprobados, ratificados y suscritos con organismos/empresas para la realización de prácticas tuteladas del alumnado universitario, en sesión ordinaria de Consejo de Gobierno, de 27 de noviembre de 2026.",
+        "fecha": "01/12/2026",
+        "tipo": "Convenio",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
+        "id": "conv-2026-01318",
+        "numero": "2026/01318",
+        "titulo": "Reglamento Orgánico 3/2019 por el que se regula la Organización y Funcionamiento de la Facultad de Veterinaria de la Universidad de Córdoba. Modificación",
+        "descripcion": "Acuerdo de Consejo de Gobierno, en sesión ordinaria de 27 de noviembre de 2026, por el que se aprueba la modificación del artículo 33 del Reglamento Orgánico 3/2019, por el que se regula la Organización y Funcionamiento de la Facultad de Veterinaria de la Universidad de Córdoba.",
+        "fecha": "01/12/2026",
+        "tipo": "Normativa",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
+        "id": "conv-2026-01317",
+        "numero": "2026/01317",
+        "titulo": "Reglamento 30/2026 de Premios Extraordinarios Fin de Grado del Centro Universitario FISIDEC",
+        "descripcion": "Acuerdo de Consejo de Gobierno, en sesión ordinaria de 27 de noviembre de 2026, por el que se aprueba el Reglamento 30/2026, de Premios Extraordinarios Fin de Grado del Centro Universitario FISIDEC.",
+        "fecha": "01/12/2026",
+        "tipo": "Normativa",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
+        "id": "conv-2026-01316",
+        "numero": "2026/01316",
+        "titulo": "Reglamento 31/2022 sobre las Bases Reguladoras de Becas UCOCampus. Modificación",
+        "descripcion": "Acuerdo de Consejo de Gobierno, en sesión ordinaria de 27 de noviembre de 2026, por el que se aprueba la modificación del Reglamento 31/2022, sobre las Bases Reguladoras de Becas UCOCampus.",
+        "fecha": "01/12/2026",
+        "tipo": "Normativa",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
+        "id": "conv-2026-01315",
+        "numero": "2026/01315",
+        "titulo": "Reglamento 29/2026 sobre las Bases Reguladoras del Programa UCO-Iberoamérica",
+        "descripcion": "Acuerdo de Consejo de Gobierno, en sesión ordinaria de 27 de noviembre de 2026, por el que se aprueba el Reglamento 29/2026, sobre las Bases Reguladoras del Programa UCOIberoamérica.",
+        "fecha": "01/12/2026",
+        "tipo": "Normativa",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
         "id": "conv-2026-01309",
         "numero": "2026/01309",
         "titulo": "Convocatoria extraordinaria ayudas contratos predoctorales modalidad contrato predoctoral prevista en Ley 14/2011,1 de junio. Listado definitivo adjudicación",
@@ -446,56 +496,6 @@
         "descripcion": "Resolución de 12 de noviembre de 2026, de la Universidad de Córdoba, por la que se declara concluido el proceso selectivo para la provisión de una plaza de personal laboral en la categoría de Técnico Especialista de Servicios Técnicos de Obras, Equipamiento y Mantenimiento en la Unidad Técnica de Obras, Equipamiento, Mantenimiento y Energía, Grupo III, por el sistema de promoción interna.",
         "fecha": "12/11/2026",
         "tipo": "Empleo",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01254",
-        "numero": "2026/01254",
-        "titulo": "Convocatoria de profesorado contratado 2/2023. Nueva propuesta definitiva plaza PAD área Ingeniería Eléctrica",
-        "descripcion": "Resolución de 10 de noviembre de 2026, de la Comisión de Contratación, por la que se hace pública nueva propuesta definitiva de contratación para la plaza de Profesor Ayudante Doctor. Código Plaza C230236, Área de Ingeniería Eléctrica.",
-        "fecha": "11/11/2026",
-        "tipo": "Empleo",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01253",
-        "numero": "2026/01253",
-        "titulo": "Propuesta definitiva de solicitudes admitidas y excluidas de la Convocatoria de los premios extraordinarios de doctorado curso 2025/2026",
-        "descripcion": "Propuesta del Vicerrectorado de Estudios de Posgrado de la Universidad de Córdoba, con fecha 11 de noviembre de 2026, por la que se publica el listado definitivo de solicitudes admitidas y excluidas de la Convocatoria de los premios extraordinarios de doctorado curso 2025/2026.",
-        "fecha": "11/11/2026",
-        "tipo": "Becas",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01252",
-        "numero": "2026/01252",
-        "titulo": "Convocatoria de Bolsa Ordinaria de Profesor Sustituto 28/2026. Listado Provisional de aspirantes admitidos y excluidos",
-        "descripcion": "Resolución de la Universidad de Córdoba de 10 de noviembre de 2026, por la que se aprueba la relación provisional de aspirantes admitidos y excluidos en la bolsa de trabajo de Profesor Sustituto Código Plaza BO262801, Área de Conocimiento: Filosofía Moral.",
-        "fecha": "11/11/2026",
-        "tipo": "Empleo",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01251",
-        "numero": "2026/01251",
-        "titulo": "Convocatoria del Programa GEN-Lidera de la Universidad de Córdoba 26/27",
-        "descripcion": "Extracto de la Resolución de fecha 11 de septiembre de 2026, del Vicerrector de Estudiantes, Acceso y Empleabilidad de la Universidad de Córdoba, por la que se convocan las bolsas o ayudas económicas para prácticas académicas externas del Programa GEN-Lidera 2026/2027.",
-        "fecha": "11/11/2026",
-        "tipo": "Becas",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01250",
-        "numero": "2026/01250",
-        "titulo": "Convocatoria becas movilidad internacional estudiantes UCO. Plan Propio de Cooperación y Educación para Desarrollo, 2026. Resolución provisional 2º llamamiento",
-        "descripcion": "Resolución del órgano instructor, de fecha 10 de noviembre de 2026, por la que se publica el listado provisional de solicitudes aprobadas en segundo llamamiento de la Convocatoria de becas de movilidad internacional a estudiantes de la UCO del Plan Propio de Cooperación y Educación para el Desarrollo, 2026.",
-        "fecha": "10/11/2026",
-        "tipo": "Becas",
         "estado": "Abierto",
         "link": "https://sede.uco.es/bouco/"
     }
