@@ -1,5 +1,25 @@
 [
     {
+        "id": "conv-2026-01344",
+        "numero": "2026/01344",
+        "titulo": "Programa de Prácticas Académicas Externas IMDEEC 2025/2026. Resolución definitiva de concesión de ayudas. Modificación",
+        "descripcion": "Resolución del Vicerrector de Estudiantes, Acceso y Empleabilidad de la Universidad de Córdoba, de fecha 4 de diciembre de 2026, por la que se modifica la resolución definitiva de concesión de ayudas a estudiantes beneficiarios/as de la convocatoria del Programa de Prácticas Académicas Externas del Instituto Municipal de Desarrollo Económico y Empleo de Córdoba (IMDEEC) 2025/2026, publicada en BOUCO nº 2026/00607, de 13 de mayo.",
+        "fecha": "04/12/2026",
+        "tipo": "Empleo",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
+        "id": "conv-2026-01343",
+        "numero": "2026/01343",
+        "titulo": "Convocatoria de bolsa Ordinaria de Profesor Sustituto 30/2026. Área Química Orgánica",
+        "descripcion": "Resolución de la Universidad de Córdoba, de 3 de diciembre de 2026, por la que se convoca concurso público de méritos para formar parte de bolsa de trabajo ordinaria de Profesor Sustituto. Código Bolsa BO263001, Área de Conocimiento Química Orgánica.",
+        "fecha": "04/12/2026",
+        "tipo": "Empleo",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
         "id": "conv-2026-01342",
         "numero": "2026/01342",
         "titulo": "Convocatoria de ayudas para contratos predoctorales para la formación de doctores (FPI2026)",
@@ -474,26 +494,6 @@
         "numero": "2026/01262",
         "titulo": "Convocatoria Comisión de Servicios PTGAS Funcionario",
         "descripcion": "Resolución de 16 de noviembre de 2026, de la Universidad de Córdoba, por la que se convoca Comisión de Servicios de puestos de trabajo de la Relación de Puestos de Trabajo (RPT) de Personal Técnico, de Gestión y de Administración y Servicios (PTGAS) funcionario.",
-        "fecha": "17/11/2026",
-        "tipo": "Empleo",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01261",
-        "numero": "2026/01261",
-        "titulo": "Programa Becas Santander Complemento a las Prácticas 2026 (Edición I). Relación definitiva de solicitudes admitidas y excluidas",
-        "descripcion": "Resolución del Vicerrector de Estudiantes, Acceso y Empleabilidad de la Universidad de Córdoba, de fecha 16 de noviembre de 2026, por la que se publica la relación definitiva de solicitudes admitidas y excluidas de estudiantes participantes en la convocatoria del Programa Becas Santander Complemento a las Prácticas 2026 (Edición I).",
-        "fecha": "17/11/2026",
-        "tipo": "Becas",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01260",
-        "numero": "2026/01260",
-        "titulo": "Constitución de listado de llamamiento en la Unidad Técnica de Obras, Equipamiento, Mantenimiento y Energía",
-        "descripcion": "Resolución de 16 de noviembre de 2026, del Gerente de la Universidad de Córdoba, por la que se establece el procedimiento para cubrir necesidades urgentes e inaplazables de Personal Laboral en la Unidad Técnica de Obras, Equipamiento, Mantenimiento y Energía, de una plaza de Titulado de Grado Medio S.T.O.E.M (Arquitecto Técnico), Grupo II.",
         "fecha": "17/11/2026",
         "tipo": "Empleo",
         "estado": "Abierto",
