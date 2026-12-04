@@ -1,5 +1,55 @@
 [
     {
+        "id": "conv-2026-01342",
+        "numero": "2026/01342",
+        "titulo": "Convocatoria de ayudas para contratos predoctorales para la formación de doctores (FPI2026)",
+        "descripcion": "Resolución de 3 de diciembre de 2026, del Rector de la Universidad de Córdoba, por la que se aprueba la convocatoria de ayudas para contratos predoctorales para la formación de doctores (2026) contemplada en el Subprograma Estatal de Formación del Programa Estatal para Desarrollar, Atraer y Retener Talento, en el marco del Plan Estatal de Investigación Científica, Técnica y de Innovación 2024-2027.",
+        "fecha": "03/12/2026",
+        "tipo": "Empleo",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
+        "id": "conv-2026-01341",
+        "numero": "2026/01341",
+        "titulo": "Suplencia de la Presidencia del Comité de Evaluación de la Convocatoria 2026 del Premio \"María Zambrano\"",
+        "descripcion": "Resolución de 3 de diciembre de 2026, de la Vicerrectora de Igualdad, Inclusión y Justicia Social de la Universidad de Córdoba, por la que se acuerda la suplencia de la Presidencia del Comité de Evaluación de la Convocatoria 2026 del Premio \"María Zambrano\".",
+        "fecha": "03/12/2026",
+        "tipo": "Becas",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
+        "id": "conv-2026-01340",
+        "numero": "2026/01340",
+        "titulo": "Convocatoria de Bolsa Ordinaria de Profesor Sustituto 29/2026. Listado Definitivo de aspirantes admitidos y excluidos",
+        "descripcion": "Resolución de la Universidad de Córdoba, de 2 de diciembre de 2026, por la que se aprueba la relación definitiva de aspirantes admitidos y excluidos en la bolsa de trabajo de Profesor Sustituto. Código Bolsa BO262901, Área de Conocimiento Didáctica de la Matemática.",
+        "fecha": "03/12/2026",
+        "tipo": "Empleo",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
+        "id": "conv-2026-01338",
+        "numero": "2026/01338",
+        "titulo": "Convocatoria de Profesorado Contratado 2/2023. Nueva propuesta definitiva para contratación. Área Ingeniería Eléctrica",
+        "descripcion": "Resolución de 2 de diciembre de 2026, de la Comisión de Contratación, por la que se hace pública nueva propuesta definitiva de contratación para la plaza de Profesor Ayudante Doctor. Código plaza C230236, Área de Conocimiento Ingeniería Eléctrica.",
+        "fecha": "03/12/2026",
+        "tipo": "Empleo",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
+        "id": "conv-2026-01337",
+        "numero": "2026/01337",
+        "titulo": "Convocatoria Comisión de Servicios de PTGAS Funcionario. Conclusión del procedimiento. Código del puesto: RHPLRA01",
+        "descripcion": "Resolución de 2 de diciembre de 2026, de la Universidad de Córdoba, por la que se declara la conclusión del procedimiento de Comisión de Servicios. Código del puesto: RHPLRA01.",
+        "fecha": "03/12/2026",
+        "tipo": "Empleo",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
         "id": "conv-2026-01319",
         "numero": "2026/01319",
         "titulo": "Relación de Convenios aprobados, ratificados y suscritos con organismos/empresas para la realización de prácticas tuteladas del alumnado universitario",
@@ -445,56 +495,6 @@
         "titulo": "Constitución de listado de llamamiento en la Unidad Técnica de Obras, Equipamiento, Mantenimiento y Energía",
         "descripcion": "Resolución de 16 de noviembre de 2026, del Gerente de la Universidad de Córdoba, por la que se establece el procedimiento para cubrir necesidades urgentes e inaplazables de Personal Laboral en la Unidad Técnica de Obras, Equipamiento, Mantenimiento y Energía, de una plaza de Titulado de Grado Medio S.T.O.E.M (Arquitecto Técnico), Grupo II.",
         "fecha": "17/11/2026",
-        "tipo": "Empleo",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01259",
-        "numero": "2026/01259",
-        "titulo": "Convocatoria Comisión de Servicios de PTGAS funcionario. Adjudicación de puestos de trabajo",
-        "descripcion": "Resolución de 16 de noviembre de 2026, de la Universidad de Córdoba, por la que se resuelve la adjudicación de puestos de trabajo de la Relación de Puestos de Trabajo (RPT) de Personal Técnico, de Gestión y de Administración y Servicios Funcionario por el procedimiento de Comisión de Servicios.",
-        "fecha": "17/11/2026",
-        "tipo": "Empleo",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01258",
-        "numero": "2026/01258",
-        "titulo": "Libre Designación Personal Técnico, de Gestión y Administración y de Servicios Funcionario. Adjudicación de puestos de trabajo",
-        "descripcion": "Resolución de 13 de noviembre de 2026, de la Universidad de Córdoba, por la que se adjudican los puestos de trabajo de la RPT de Personal Técnico, de Gestión y de Administración y Servicios (PTGAS) Funcionario, por el sistema de libre designación.",
-        "fecha": "13/11/2026",
-        "tipo": "Empleo",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01257",
-        "numero": "2026/01257",
-        "titulo": "Convocatoria de bolsa Ordinaria de Profesor Sustituto 29/2026. Área Didáctica de la Matemática",
-        "descripcion": "Resolución de la Universidad de Córdoba de 12 de noviembre de 2026, por la que se convoca concurso público de méritos para formar parte de bolsa de trabajo ordinaria de Profesor Sustituto. Código Bolsa BO262901, Área de Conocimiento Didáctica de la Matemática.",
-        "fecha": "13/11/2026",
-        "tipo": "Empleo",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01256",
-        "numero": "2026/01256",
-        "titulo": "Resolución definitiva de la Submodalidad 3.1 Estancias breves en centros de investigación extranjeros",
-        "descripcion": "Resolución de la Vicerrectora de Política Científica, de 9 de noviembre de 2026, por la que se aprueba la resolución definitiva de concesión de la Submodalidad 3.1 Estancias breves en centros de investigación extranjeros, del Plan Propio de Investigación \"Enrique Aguilar Benítez de Lugo\" 2026.",
-        "fecha": "13/11/2026",
-        "tipo": "Resolución",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01255",
-        "numero": "2026/01255",
-        "titulo": "Concurso-oposición Técnico Especialista STOEM (UT), promoción interna. Resolución de conclusión del proceso selectivo",
-        "descripcion": "Resolución de 12 de noviembre de 2026, de la Universidad de Córdoba, por la que se declara concluido el proceso selectivo para la provisión de una plaza de personal laboral en la categoría de Técnico Especialista de Servicios Técnicos de Obras, Equipamiento y Mantenimiento en la Unidad Técnica de Obras, Equipamiento, Mantenimiento y Energía, Grupo III, por el sistema de promoción interna.",
-        "fecha": "12/11/2026",
         "tipo": "Empleo",
         "estado": "Abierto",
         "link": "https://sede.uco.es/bouco/"
