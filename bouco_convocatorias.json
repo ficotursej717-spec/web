@@ -1,5 +1,55 @@
 [
     {
+        "id": "conv-2026-01352",
+        "numero": "2026/01352",
+        "titulo": "Resolución provisional II Convocatoria 2026 de Proyectos Propios de Investigación y Transferencia de la Universidad de Córdoba",
+        "descripcion": "Resolución de la Directora General de la OTC, de 9 de diciembre de 2026, por la que se publica la relación provisional de proyectos concedidos y excluidos en la II Convocatoria 2026 de Proyectos Propios de Investigación y Transferencia de la Universidad de Córdoba.",
+        "fecha": "10/12/2026",
+        "tipo": "Proyectos",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
+        "id": "conv-2026-01349",
+        "numero": "2026/01349",
+        "titulo": "Convocatoria de bolsa Ordinaria de Profesor Sustituto 20/2026. Publicación de interposición de reclamaciones a la propuesta provisional de Bolsa Código BO262003",
+        "descripcion": "Anuncio de 9 de diciembre de 2026, de la Universidad de Córdoba, por el que se procede a la notificación de la interposición de reclamaciones a la baremación de méritos de candidatos de la Bolsa Código BO262003 del Área Enfermería, resultante de la convocatoria 20/2026 (Resolución de la Universidad de Córdoba de 1 de julio de 2026, BOUCO n.º 2026/00835 de 2 de julio).",
+        "fecha": "10/12/2026",
+        "tipo": "Empleo",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
+        "id": "conv-2026-01348",
+        "numero": "2026/01348",
+        "titulo": "Modificación.Resolución definitiva de la Submodalidad 2.3 Contratos Postdoctorales UCO2026",
+        "descripcion": "Resolución de la Vicerrectora de Política Científica de 2 de diciembre, por la que se modifica la resolución de 9 de noviembre de 2026, por la que se aprueba la resolución definitiva de concesión de la submodalidad 2.3. Contratos Postdoctorales UCO, del Plan Propio de Investigación \"Enrique Aguilar Benítez de Lugo\" 2026",
+        "fecha": "10/12/2026",
+        "tipo": "Empleo",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
+        "id": "conv-2026-01346",
+        "numero": "2026/01346",
+        "titulo": "Convocatoria de bolsa Ordinaria de Profesor Sustituto 21/2026. Propuesta Provisional Bolsa Código BO262102",
+        "descripcion": "Resolución de la presidenta de la Comisión de Contratación de 4 de diciembre de 2026, por la que se aprueba la constitución provisional de la bolsa Ordinaria de Profesor Sustituto Bolsa Código BO262102 del Área Antropología Social, resultante de la convocatoria 21/2026 (Resolución de la Universidad de Córdoba de 10 de julio de 2026, BOUCO n.º 2026/00862 de 10 de julio).",
+        "fecha": "10/12/2026",
+        "tipo": "Empleo",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
+        "id": "conv-2026-01345",
+        "numero": "2026/01345",
+        "titulo": "Constitución listado de llamamiento en la Unidad Técnica S.T.O.E.M, Grupo II (Arquitecto Técnico). Relación definitiva personas aspirantes admitidas y excluidas",
+        "descripcion": "Resolución de 4 de diciembre de 2026, del Gerente de la Universidad de Córdoba, por la que se hace pública la relación definitiva de personas aspirantes admitidas y excluidas al listado de llamamiento de Personal Laboral en la Unidad Técnica de Obras, Equipamiento, Mantenimiento y Energía, de Técnico Especialista S.T.O.E.M (Arquitecto Técnico), Grupo II.",
+        "fecha": "10/12/2026",
+        "tipo": "Empleo",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
         "id": "conv-2026-01344",
         "numero": "2026/01344",
         "titulo": "Programa de Prácticas Académicas Externas IMDEEC 2025/2026. Resolución definitiva de concesión de ayudas. Modificación",
@@ -445,56 +495,6 @@
         "titulo": "Concurso Oposición Técnico Auxiliar de Laboratorio. Resolución de conclusión del proceso selectivo",
         "descripcion": "Resolución de 18 de noviembre de 2026, de la Universidad de Córdoba, por la que se declara concluido el proceso selectivo para la provisión de diez plazas de personal laboral en la categoría de Técnico Auxiliar de Laboratorio, Grupo IV, por el sistema general de acceso libre.",
         "fecha": "18/11/2026",
-        "tipo": "Empleo",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01266",
-        "numero": "2026/01266",
-        "titulo": "Convocatoria del Programa Santander X Spain Awards Proyectos Emprendedores Universitarios 2025. Propuesta de Resolución Provisional",
-        "descripcion": "Resolución de la Jefatura del Servicio de Formación Continua, Empleabilidad y Emprendimiento de la Universidad de Córdoba, de fecha 17 de noviembre de 2026, por la que se publica la propuesta de resolución provisional de concesión de premios de la convocatoria del Programa Santander X Spain Awards Proyectos Emprendedores Universitarios 2025.",
-        "fecha": "17/11/2026",
-        "tipo": "Proyectos",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01265",
-        "numero": "2026/01265",
-        "titulo": "Resolución definitiva Plan de Innovación Docente 2026/2027",
-        "descripcion": "Resolución de 17 de noviembre de 2026, del Vicerrector de Estudios de Grado, Calidad, Innovación Docente y Política Lingüística, por la que se publica la relación definitiva de Proyectos de Innovación Docente concedidos dentro del Plan de Innovación Docente 2026/2027.",
-        "fecha": "17/11/2026",
-        "tipo": "Proyectos",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01264",
-        "numero": "2026/01264",
-        "titulo": "Resolución definitiva del XIV Premio de Poesía Joven Universitaria UCOPOÉTICA 2026",
-        "descripcion": "Resolución de 16 de noviembre de 2026, del Vicerrectorado de Salud, Cultura y Bienestar, por la que se resuelve el XIV Premio de Poesía Joven Universitaria UCOPOÉTICA 2026.",
-        "fecha": "17/11/2026",
-        "tipo": "Becas",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01263",
-        "numero": "2026/01263",
-        "titulo": "II Convocatoria 2026 de Proyectos Propios de Investigación y Transferencia de la Universidad de Córdoba",
-        "descripcion": "Resolución de la Directora General de la OTC, de 16 de noviembre de 2026, por la que se publica el listado provisional de solicitudes admitidas y excluidas de la II Convocatoria 2026 de Proyectos Propios de Investigación y Transferencia de la Universidad de Córdoba.",
-        "fecha": "17/11/2026",
-        "tipo": "Proyectos",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01262",
-        "numero": "2026/01262",
-        "titulo": "Convocatoria Comisión de Servicios PTGAS Funcionario",
-        "descripcion": "Resolución de 16 de noviembre de 2026, de la Universidad de Córdoba, por la que se convoca Comisión de Servicios de puestos de trabajo de la Relación de Puestos de Trabajo (RPT) de Personal Técnico, de Gestión y de Administración y Servicios (PTGAS) funcionario.",
-        "fecha": "17/11/2026",
         "tipo": "Empleo",
         "estado": "Abierto",
         "link": "https://sede.uco.es/bouco/"
