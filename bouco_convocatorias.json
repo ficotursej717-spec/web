@@ -1,5 +1,55 @@
 [
     {
+        "id": "conv-2026-01358",
+        "numero": "2026/01358",
+        "titulo": "Creación de Comisiones delegadas de Junta de Escuela de la Escuela Politécnica Superior de Córdoba",
+        "descripcion": "Acuerdo de Junta de Escuela Ordinaria de la Escuela Politécnica Superior de Córdoba, de 3 de diciembre de 2026 (nº10/2026, punto 2), por el que se propone la creación de las Comisiones Delegadas de Junta de Escuela.",
+        "fecha": "10/12/2026",
+        "tipo": "Normativa",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
+        "id": "conv-2026-01357",
+        "numero": "2026/01357",
+        "titulo": "Notificaciones electrónicas al alumnado de la Universidad de Córdoba",
+        "descripcion": "Resolución rectoral, de 10 de diciembre de 2026, por la que se declara obligado a recibir notificaciones electrónicas al alumnado de estudios de Grado, Máster Universitario y Doctorado de la Universidad de Córdoba.",
+        "fecha": "10/12/2026",
+        "tipo": "Resolución",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
+        "id": "conv-2026-01356",
+        "numero": "2026/01356",
+        "titulo": "Convocatoria de bolsa Ordinaria de Profesor Sustituto 16/2026. Corrección de errores en la propuesta definitiva",
+        "descripcion": "Corrección de errores advertidos en la Resolución de la presidenta de la Comisión de Contratación, de 1 de diciembre de 2026, por la que se aprueba la constitución definitiva de la bolsa Ordinaria de Profesor Sustituto. Código Bolsa BO261602, Área de Conocimiento Ciencia de los Materiales e Ingeniería Metalúrgica.",
+        "fecha": "10/12/2026",
+        "tipo": "Empleo",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
+        "id": "conv-2026-01355",
+        "numero": "2026/01355",
+        "titulo": "Resolución definitiva convocatoria de incentivos para alojamiento en la Residencia Universitaria de Belmez, curso 2025-2026",
+        "descripcion": "Resolución de 30 de noviembre de 2026, del Vicerrectorado de Estudiantes, Acceso y Empleabilidad de la Universidad de Córdoba, por la que se hace pública la relación definitiva de solicitudes concedidas y denegadas en la convocatoria de incentivos para alojamiento en la Residencia Universitaria de Belmez para el curso 2025/2026.",
+        "fecha": "10/12/2026",
+        "tipo": "Resolución",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
+        "id": "conv-2026-01354",
+        "numero": "2026/01354",
+        "titulo": "Convocatoria de bolsa Ordinaria de Profesor Sustituto 27/2026. Constitución definitiva. Área Derecho Internacional Público y Relaciones Internacionales",
+        "descripcion": "Resolución de la presidenta de la Comisión de Contratación, de 9 de diciembre de 2026, por la que se aprueba la constitución definitiva de la bolsa Ordinaria de Profesor Sustituto. Código Bolsa BO262701, Área de Conocimiento Derecho Internacional Público y Relaciones Internacionales, resultante de la convocatoria 27/2026 (Resolución de la Universidad de Córdoba de 16 de octubre de 2026, BOUCO n.º 2026/01169, de 19 de octubre).",
+        "fecha": "10/12/2026",
+        "tipo": "Empleo",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
         "id": "conv-2026-01352",
         "numero": "2026/01352",
         "titulo": "Resolución provisional II Convocatoria 2026 de Proyectos Propios de Investigación y Transferencia de la Universidad de Córdoba",
@@ -446,56 +496,6 @@
         "descripcion": "Extracto de la Resolución del Vicerrector de Estudiantes, Acceso y Empleabilidad, de fecha 18 de noviembre de 2026, por la que se convocan Becas destinadas a financiar los precios públicos del alumnado del Centro Intergeneracional \"Francisco Santisteban\".",
         "fecha": "20/11/2026",
         "tipo": "Becas",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01274",
-        "numero": "2026/01274",
-        "titulo": "Propuesta provisional de concesión de premios extraordinarios de doctorado correspondientes a la convocatoria del curso 2025/2026",
-        "descripcion": "Acuerdo de la Comisión de másteres y doctorado de la Universidad de Córdoba, de 19 de noviembre de 2025, por el que se publica la propuesta de concesión de los premios extraordinarios de doctorado correspondientes a la convocatoria del curso 2025/2026.",
-        "fecha": "19/11/2026",
-        "tipo": "Normativa",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01273",
-        "numero": "2026/01273",
-        "titulo": "Resolución de concesión de ayudas Erasmus+ (Acción KA1). Movilidad de personal con fines docentes \"Staff Mobility for Teaching Assignment\". Cursos 25/26 y 26/27",
-        "descripcion": "Resolución de 16 de noviembre de 2026, del Vicerrectorado de Internacionalización de la Universidad de Córdoba, por la que se publican los beneficiarios de las ayudas Erasmus+ (Acción KA1). Movilidad de personal con fines docentes \"Staff Mobility for Teaching Assignment\". Cursos 25/26 y 26/27.",
-        "fecha": "19/11/2026",
-        "tipo": "Empleo",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01272",
-        "numero": "2026/01272",
-        "titulo": "Concurso de Traslado de Personal Técnico, de Gestión y de Administración y Servicios (PTGAS) Laboral en el Área de Laboratorio. Resolución final",
-        "descripcion": "Resolución de 18 de noviembre de 2026, de la Universidad de Córdoba, por la que se anuncia la conclusión del concurso de traslados de Personal Técnico, de Gestión y de Administración y Servicios Laboral en el Área de Laboratorio.",
-        "fecha": "18/11/2026",
-        "tipo": "Empleo",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01271",
-        "numero": "2026/01271",
-        "titulo": "Convocatoria de Bolsa Ordinaria de Profesor Sustituto 28/2026. Listado definitivo de aspirantes admitidos y excluidos",
-        "descripcion": "Resolución de la Universidad de Córdoba, de 18 noviembre de 2026, por la que se aprueba la relación definitiva de aspirantes admitidos y excluidos en la bolsa de trabajo de Profesor Sustituto. Código Bolsa BO262801, Área de Conocimiento Filosofía Moral.",
-        "fecha": "18/11/2026",
-        "tipo": "Empleo",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01270",
-        "numero": "2026/01270",
-        "titulo": "Concurso Oposición Técnico Auxiliar de Laboratorio. Resolución de conclusión del proceso selectivo",
-        "descripcion": "Resolución de 18 de noviembre de 2026, de la Universidad de Córdoba, por la que se declara concluido el proceso selectivo para la provisión de diez plazas de personal laboral en la categoría de Técnico Auxiliar de Laboratorio, Grupo IV, por el sistema general de acceso libre.",
-        "fecha": "18/11/2026",
-        "tipo": "Empleo",
         "estado": "Abierto",
         "link": "https://sede.uco.es/bouco/"
     }
