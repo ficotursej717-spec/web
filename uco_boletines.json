@@ -1,5 +1,10 @@
 [
     {
+        "titulo": "Boletín de Novedades - Sábado, 12 de Diciembre de 2026",
+        "fecha": "12 Diciembre 2026",
+        "link": "https://www.uco.es/servicios/actualidad/boletines/listid-1/mailid-5030-boletin-general-nueva-imagen?tmpl=component&tmpl=component"
+    },
+    {
         "titulo": "Boletín de Novedades - Viernes, 11 de Diciembre de 2026",
         "fecha": "11 Diciembre 2026",
         "link": "https://www.uco.es/servicios/actualidad/boletines/listid-1/mailid-5029-boletin-general-nueva-imagen?tmpl=component&tmpl=component"
@@ -118,10 +123,5 @@
         "titulo": "Boletín de Novedades - Sábado, 14 de Noviembre de 2026",
         "fecha": "14 Noviembre 2026",
         "link": "https://www.uco.es/servicios/actualidad/boletines/listid-1/mailid-5006-boletin-general-nueva-imagen?tmpl=component&tmpl=component"
-    },
-    {
-        "titulo": "Boletín de Novedades - Viernes, 13 de Noviembre de 2026",
-        "fecha": "13 Noviembre 2026",
-        "link": "https://www.uco.es/servicios/actualidad/boletines/listid-1/mailid-5005-boletin-general-nueva-imagen?tmpl=component&tmpl=component"
     }
 ]
