@@ -1,5 +1,45 @@
 [
     {
+        "id": "conv-2026-01366",
+        "numero": "2026/01366",
+        "titulo": "1ª Convocatoria de Contratos de Personal Investigador y Técnico",
+        "descripcion": "Resolución de 14 de diciembre de 2026, de la Universidad de Córdoba, por la que se convoca a concurso público Contratos de personal investigador y técnico con cargo a Proyectos, Grupos, Contratos y Convenios de Investigación.",
+        "fecha": "14/12/2026",
+        "tipo": "Proyectos",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
+        "id": "conv-2026-01365",
+        "numero": "2026/01365",
+        "titulo": "Convocatoria de ayudas al estudio por situación de emergencia causadas por el conflicto bélico en Irán. Listado provisional solicitudes",
+        "descripcion": "Resolución de la Directora del Área de Cooperación y Solidaridad de la Universidad de Córdoba, de 14 de diciembre de 2026, por la que se publica el listado provisional de solicitudes admitidas y excluidas de la Convocatoria de ayudas al estudio por situación de emergencia causadas por el conflicto bélico en Irán.",
+        "fecha": "14/12/2026",
+        "tipo": "Becas",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
+        "id": "conv-2026-01364",
+        "numero": "2026/01364",
+        "titulo": "Convocatoria de bolsa Ordinaria de Profesor Sustituto 31/2026. Varias Áreas",
+        "descripcion": "Resolución de la Universidad de Córdoba, de 14 de diciembre de 2026, por la que se convoca concurso público de méritos para formar parte de bolsa de trabajo ordinaria de Profesor Sustituto. Código Bolsa BO263101, Área de Conocimiento Didáctica de la Expresión Musical; Código Bolsa BO263102, Área de Conocimiento Botánica; y Código Bolsa BO263103, Área de Conocimiento Ingeniería Agroforestal.",
+        "fecha": "14/12/2026",
+        "tipo": "Empleo",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
+        "id": "conv-2026-01363",
+        "numero": "2026/01363",
+        "titulo": "11.ª convocatoria de Contratos de Investigación 2026. Corrección de errores",
+        "descripcion": "Corrección de errores. Resolución de 30 de octubre de 2026, de la Universidad de Córdoba, por la que se convoca a concurso público Contratos de Investigación con cargo a Proyectos, Grupos, Contratos y Convenios de Investigación.",
+        "fecha": "14/12/2026",
+        "tipo": "Proyectos",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
         "id": "conv-2026-01362",
         "numero": "2026/01362",
         "titulo": "Convocatoria del Programa Santander X Spain Awards Proyectos Emprendedores Universitarios 2025. Resolución Definitiva",
@@ -456,46 +496,6 @@
         "descripcion": "Nueva Resolución de la Vicerrectora de Internacionalización del 24 de noviembre del 2026, por la que se modifica la Resolución de fecha de 29 de Julio de 2026, que hace pública la adjudicación definitiva de Becas Erasmus+ para movilidades de estudio. Curso 2026/2027.",
         "fecha": "24/11/2026",
         "tipo": "Becas",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01283",
-        "numero": "2026/01283",
-        "titulo": "Resolución de concesión de \"Becas Santander-Erasmus de la Universidad de Córdoba\"",
-        "descripcion": "Resolución de 19 de noviembre de 2026, del Vicerrectorado de Internacionalización de la Universidad de Córdoba, por la que se publican los beneficiarios de las \"Becas Santander-Erasmus de la Universidad de Córdoba\". Curso 2026-2027.",
-        "fecha": "23/11/2026",
-        "tipo": "Becas",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01282",
-        "numero": "2026/01282",
-        "titulo": "Resolución de concesión de becas Programa Erasmus+ de movilidad del PDI Formación Out. curso 2025-2026. Corrección de errores",
-        "descripcion": "Corrección de errores. Resolución del Vicerrectorado de Internacionalización, de 14 de julio de 2026, por la que se conceden becas Programa Erasmus+ de movilidad del PDI Formación Out. curso 2025- 2026. proyecto 2025-1-es01- a131-hed-000316044.",
-        "fecha": "23/11/2026",
-        "tipo": "Proyectos",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01281",
-        "numero": "2026/01281",
-        "titulo": "Resolución de Concesión de becas Programa Erasmus+ de movilidad del PTGAS. Formación Out. Curso 2025-2026. Corrección de errores",
-        "descripcion": "Corrección de errores. Resolución del Vicerrectorado de Internacionalización, de 09 de julio de 2026, por la que se conceden becas Programa Erasmus+ de movilidad del Personal Técnico, de Gestión y de Administración y Servicios. Formación Out. Curso 2025-2026. Proyecto 2025-1-Es01-Ka131- Hed-000316044.",
-        "fecha": "23/11/2026",
-        "tipo": "Proyectos",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01280",
-        "numero": "2026/01280",
-        "titulo": "9.ª convocatoria de Contratos de Investigación 2026. Corrección de errores",
-        "descripcion": "Corrección de errores. Resolución de 18 de septiembre de 2026, de la Universidad de Córdoba, por la que se convoca a concurso público Contratos de Investigación con cargo a Proyectos, Grupos, Contratos y Convenios de Investigación.",
-        "fecha": "20/11/2026",
-        "tipo": "Proyectos",
         "estado": "Abierto",
         "link": "https://sede.uco.es/bouco/"
     }
