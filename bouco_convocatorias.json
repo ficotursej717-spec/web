@@ -1,5 +1,45 @@
 [
     {
+        "id": "conv-2026-01372",
+        "numero": "2026/01372",
+        "titulo": "Resolución definitiva de concesión Modalidad III A: Concurso de Ideas de Negocio del XII Plan Propio Galileo de Innovación y Transferencia",
+        "descripcion": "Resolución del Vicerrector de Transferencia, Formación Continua y Emprendimiento de la Universidad de Córdoba, de 16 de diciembre de 2026, por la que se hace pública la resolución definitiva de la relación de ideas premiadas en la Modalidad III.A: Concurso de Ideas de Negocio de la Universidad de Córdoba.",
+        "fecha": "16/12/2026",
+        "tipo": "Empleo",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
+        "id": "conv-2026-01371",
+        "numero": "2026/01371",
+        "titulo": "Actualización definitiva complementaria de las listas de acreditados en la Universidad de Córdoba",
+        "descripcion": "Resolución de 16 de diciembre de 2026, del Vicerrectorado de Personal Docente e Investigador, por la que se publica lista definitiva complementaria de Profesorado acreditado al cuerpo de Profesorado Titular de Universidad.",
+        "fecha": "16/12/2026",
+        "tipo": "Empleo",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
+        "id": "conv-2026-01370",
+        "numero": "2026/01370",
+        "titulo": "Resolución provisional de concesión del III Premio \"Sanidad de los animales de compañía\" de la Cátedra Canitas de animales de compañía",
+        "descripcion": "Resolución de la Dirección de la Cátedra Canitas de animales de compañía, de 15 de diciembre de 2026, por la que se publica la propuesta de resolución provisional de concesión de la Convocatoria del III Premio \"Sanidad de los animales de compañía\" de la Cátedra Canitas.",
+        "fecha": "16/12/2026",
+        "tipo": "Becas",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
+        "id": "conv-2026-01369",
+        "numero": "2026/01369",
+        "titulo": "Resolución definitiva de Ayudas de Matrícula en el programa de inclusión social para la permanencia en la UCO-Gata Cattana 2026/2027",
+        "descripcion": "Resolución definitiva de la Vicerrectora de Igualdad, Inclusión y Justicia Social, de 14 de diciembre de 2026, por la que se hace pública la relación definitiva de concesión de ayudas de Matrícula en el programa de inclusión social para la permanencia en UCO-Gata Cattana, para el curso 26/27.",
+        "fecha": "16/12/2026",
+        "tipo": "Becas",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
         "id": "conv-2026-01368",
         "numero": "2026/01368",
         "titulo": "Diploma de Especialización en Servicios y Mercados Financieros",
@@ -455,46 +495,6 @@
         "titulo": "Propuesta de Resolución Provisional de Ayudas de Matrícula en el programa de inclusión social para la permanencia en UCO-Gata Cattana 2026/2027",
         "descripcion": "Propuesta de Resolución Provisional, de la Jefa del Servicio de Equidad, de 25 de noviembre de 2026, por la que se hace pública la relación provisional de concesión de ayudas de matrícula en el programa de inclusión social para la permanencia en UCO-Gata Cattana.",
         "fecha": "25/11/2026",
-        "tipo": "Becas",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01290",
-        "numero": "2026/01290",
-        "titulo": "Extracto de la Convocatoria de ayudas al estudio por situación de emergencia causadas por el conflicto bélico en Irán",
-        "descripcion": "Extracto de la Resolución del 23 de noviembre de 2026, de la Vicerrectora de Igualdad, Inclusión y Justicia Social de la Universidad de Córdoba, por la que se convocan las ayudas al estudio por situación de emergencia causadas por el conflicto bélico en Irán, 2026.",
-        "fecha": "25/11/2026",
-        "tipo": "Becas",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01289",
-        "numero": "2026/01289",
-        "titulo": "Convocatoria Comisión de Servicios de PTGA funcionario. Relación provisional de personas admitidas y excluidas",
-        "descripcion": "Resolución de 24 de noviembre de 2026, de la Universidad de Córdoba, por la que se declara aprobada la relación provisional de personas admitidas y excluidas por el procedimiento de Comisión de Servicios.",
-        "fecha": "25/11/2026",
-        "tipo": "Resolución",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01287",
-        "numero": "2026/01287",
-        "titulo": "Extracto de la convocatoria de Ayudas para el estudiantado en riesgo de exclusión social. Curso 2026/2027",
-        "descripcion": "Resolución de 23 de noviembre de 2026, del Vicerrectorado de Estudiantes, Acceso y Empleabilidad, por la que se convocan Ayudas para el estudiantando en riesgo de exclusión social para el curso 2026/2027.",
-        "fecha": "24/11/2026",
-        "tipo": "Becas",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01286",
-        "numero": "2026/01286",
-        "titulo": "Listado definitivo de solicitudes admitidas y excluidas del II Premio Sanidad del Olivar de la Cátedra Olive Health para trabajos Fin de Grado y Fin de Máster",
-        "descripcion": "Resolución del Vicerrector de Transferencia, Formación Continua y Emprendimiento, de fecha 23 de noviembre de 2026, por la que se publica el listado definitivo de solicitudes admitidas y excluidas en la Convocatoria del II Premio Sanidad del Olivar de la Cátedra Olive Health para trabajos de Fin de Grado y Fin de Máster.",
-        "fecha": "24/11/2026",
         "tipo": "Becas",
         "estado": "Abierto",
         "link": "https://sede.uco.es/bouco/"
