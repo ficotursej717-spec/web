@@ -1,5 +1,55 @@
 [
     {
+        "id": "conv-2026-01392",
+        "numero": "2026/01392",
+        "titulo": "Resolución definitiva de premiados de la Convocatoria XXV Premios de Investigación de la Universidad de Córdoba",
+        "descripcion": "Resolución de la Vicerrectora de Política Científica, de 17 de diciembre de 2026, por la que se aprueba la resolución definitiva de concesión de la Convocatoria XXV Premios de Investigación de la Universidad de Córdoba, del Plan Propio de Investigación \"Enrique Aguilar Benítez de Lugo\" 2026.",
+        "fecha": "18/12/2026",
+        "tipo": "Becas",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
+        "id": "conv-2026-01390",
+        "numero": "2026/01390",
+        "titulo": "Convocatoria de Bolsa Extraordinaria de Profesor Sustituto 9/2026. Área Producción Animal",
+        "descripcion": "Corrección de errores a la Resolución de la Universidad de Córdoba de 17 de diciembre de 2026, por la que se convoca concurso público de méritos para formar parte de bolsa de trabajo extraordinaria de Profesor Sustituto.",
+        "fecha": "18/12/2026",
+        "tipo": "Empleo",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
+        "id": "conv-2026-01389",
+        "numero": "2026/01389",
+        "titulo": "Concurso-oposición Técnico Especialista de Laboratorio, promoción interna. Resolución de conclusión del proceso selectivo",
+        "descripcion": "Resolución de 18 de diciembre de 2026, de la Universidad de Córdoba, por la que se declara concluido el proceso selectivo para la provisión de cuatro plazas de personal laboral en la categoría de Técnico Especialista de Laboratorio, Grupo III, por el sistema de promoción interna.",
+        "fecha": "18/12/2026",
+        "tipo": "Empleo",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
+        "id": "conv-2026-01385",
+        "numero": "2026/01385",
+        "titulo": "Programa Santander X Spain Awards Proyectos Emprendedores Universitarios 2026. Relación provisional de solicitudes admitidas y excluidas",
+        "descripcion": "Resolución de la Jefatura del Servicio de Formación Continua, Empleabilidad y Emprendimiento de la Universidad de Córdoba, de fecha 17 de diciembre de 2026, por la que se publica la relación provisional de solicitudes admitidas y excluidas de estudiantes participantes en la convocatoria del Programa Santander X Spain Awards Proyectos Emprendedores Universitarios 2026.",
+        "fecha": "18/12/2026",
+        "tipo": "Proyectos",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
+        "id": "conv-2026-01384",
+        "numero": "2026/01384",
+        "titulo": "Extracto Convocatoria becas Programa Propio UCOGlobal Iberoamérica Grado para realización de estancias de estudios y prácticas en universidades iberoamericanas",
+        "descripcion": "Resolución de la Vicerrectora de Internacionalización, de fecha 17 de diciembre de 2026, por la que se aprueba la Convocatoria de becas para Grado destinadas a la realización de estancias de estudios y prácticas en universidades iberoamericanas. Programa Propio UCOGlobal Iberoamérica. Estudios y Prácticas. Curso 2027/2028.",
+        "fecha": "18/12/2026",
+        "tipo": "Becas",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
         "id": "conv-2026-01381",
         "numero": "2026/01381",
         "titulo": "Calendario de Transferencias 2027",
@@ -446,56 +496,6 @@
         "descripcion": "Acuerdo de la Comisión de Acción Social, en sesión de 27 de noviembre de 2026, por el que se aprueba listado complementario definitivo de ayudas concedidas y denegadas No Automáticas, solicitadas desde el 1 de enero de 2026 al 30 de junio de 2026, con cargo al Fondo de Acción Social, para el personal al servicio de esta Universidad, excepto Escuelas/Aulas de Verano.",
         "fecha": "30/11/2026",
         "tipo": "Normativa",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01302",
-        "numero": "2026/01302",
-        "titulo": "Listado definitivo de ayudas de Acción Social, Matrícula Externa, solicitadas del 1 de julio al 30 de septiembre de 2026",
-        "descripcion": "Acuerdo de la Comisión de Acción Social, en sesión de 27 de noviembre de 2026, por el que se aprueba listado definitivo de ayudas concedidas y denegadas Matrículas Externa, solicitadas del 1 de julio de 2026 al 30 de septiembre de 2026, con cargo al Fondo de Acción Social, para el personal al servicio de esta Universidad.",
-        "fecha": "30/11/2026",
-        "tipo": "Normativa",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01300",
-        "numero": "2026/01300",
-        "titulo": "Modalidad III.A: Concurso de Ideas de Negocio del XII Plan Propio Galileo de Innovación y Transferencia",
-        "descripcion": "Resolución de la Directora General de la OTC de la Universidad de Córdoba, de 27 de noviembre de 2026, por la que se publica la resolución provisional de solicitudes concedidas de la Modalidad III.A: Concurso de Ideas de Negocio de la Universidad de Córdoba del XII Plan Propio Galileo de Innovación y Transferencia.",
-        "fecha": "27/11/2026",
-        "tipo": "Empleo",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01299",
-        "numero": "2026/01299",
-        "titulo": "Resolución definitiva de Ayudas para la adquisición de niveles de competencia lingüística en estudios oficiales de Grado. Curso 2025/2026",
-        "descripcion": "Resolución de 27 de noviembre de 2026, del Vicerrectorado de Estudiantes, Acceso y Empleabilidad, por la que se publica la relación definitiva de solicitudes concedidas y denegadas de la convocatoria de Ayudas para la adquisición de niveles de competencia lingüística en estudios oficiales de Grado, curso 2025/2026.",
-        "fecha": "27/11/2026",
-        "tipo": "Becas",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01298",
-        "numero": "2026/01298",
-        "titulo": "Resolución definitiva de la Convocatoria de becas movilidad internacional a estudiantes UCO, del Plan Propio de Cooperación y Educación para el Desarrollo 2026",
-        "descripcion": "Resolución del Vicerrectorado de Igualdad, Inclusión y Justicia Social, de fecha 26 de noviembre de 2026, por la que se publica el listado definitivo de solicitudes aprobadas y desestimadas en 2º llamamiento de la Convocatoria de becas de movilidad internacional a estudiantes de la UCO del Plan Propio de Cooperación y Educación para el Desarrollo, 2026.",
-        "fecha": "27/11/2026",
-        "tipo": "Becas",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01297",
-        "numero": "2026/01297",
-        "titulo": "Convocatoria Libre Designación Personal Técnico, de Gestión y de Administración y Servicios Funcionario",
-        "descripcion": "Resolución de 26 de noviembre de 2026, de la Universidad de Córdoba, por la que se convoca provisión de puesto de trabajo de la Relación de Puestos de Trabajo (RPT) de Personal Técnico, de Gestión y de Administración y Servicios (PTGAS) Funcionario, por el sistema de libre designación.",
-        "fecha": "26/11/2026",
-        "tipo": "Empleo",
         "estado": "Abierto",
         "link": "https://sede.uco.es/bouco/"
     }
