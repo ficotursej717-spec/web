@@ -1,5 +1,15 @@
 [
     {
+        "id": "conv-2026-01393",
+        "numero": "2026/01393",
+        "titulo": "Resolución rectoral sobre nueva afectación de remanentes de proyectos propios de investigación y transferencia (PPIT)",
+        "descripcion": "Resolución del Rector de la Universidad de Córdoba, de 18 de diciembre de 2026, relativa a las propuestas de nueva afectación de remanentes conforme al artículo 9.3 del Reglamento 35/2021 de Proyectos Propios de Investigación y Transferencia procedentes de remanentes de Contratos de Investigadores de la UCO.",
+        "fecha": "21/12/2026",
+        "tipo": "Proyectos",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
         "id": "conv-2026-01392",
         "numero": "2026/01392",
         "titulo": "Resolución definitiva de premiados de la Convocatoria XXV Premios de Investigación de la Universidad de Córdoba",
@@ -486,16 +496,6 @@
         "descripcion": "Resolución de la presidenta de la Comisión de Contratación de 30 de noviembre de 2026, por la que se aprueba la constitución provisional de la bolsa Ordinaria de Profesor Sustituto Código Plaza BO262003, del Área Enfermería, resultante de la convocatoria 20/2026 (Resolución de la Universidad de Córdoba de 1 de julio de 2026, BOUCO n.º 026/00835 de 2 de julio).",
         "fecha": "30/11/2026",
         "tipo": "Empleo",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01304",
-        "numero": "2026/01304",
-        "titulo": "Listado complementario definitivo de ayudas de Acción Social concedidas y denegadas, no automáticas, solicitadas desde el 1 de enero al 30 de junio de 2026",
-        "descripcion": "Acuerdo de la Comisión de Acción Social, en sesión de 27 de noviembre de 2026, por el que se aprueba listado complementario definitivo de ayudas concedidas y denegadas No Automáticas, solicitadas desde el 1 de enero de 2026 al 30 de junio de 2026, con cargo al Fondo de Acción Social, para el personal al servicio de esta Universidad, excepto Escuelas/Aulas de Verano.",
-        "fecha": "30/11/2026",
-        "tipo": "Normativa",
         "estado": "Abierto",
         "link": "https://sede.uco.es/bouco/"
     }
