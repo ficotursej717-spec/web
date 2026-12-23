@@ -1,5 +1,55 @@
 [
     {
+        "id": "conv-2026-01421",
+        "numero": "2026/01421",
+        "titulo": "Extracto de la Convocatoria de becas Programa Propio UCOGlobal EEUU-Canadá para Grado destinadas a la realización de estancias de estudios y prácticas",
+        "descripcion": "Resolución de la Vicerrectora de Internacionalización, de fecha 23 de diciembre de 2026, por la que se aprueba la Convocatoria de becas para Grado destinadas a la realización de estancias de estudios y prácticas en universidades norteamericanas. Programa Propio UCOGlobal EEUU-Canadá. Estudios y Prácticas. Curso 2027/2028.",
+        "fecha": "23/12/2026",
+        "tipo": "Becas",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
+        "id": "conv-2026-01420",
+        "numero": "2026/01420",
+        "titulo": "Extracto de la Convocatoria de Becas Erasmus+ (Acción KA1) Movilidad de prácticas \"SMT\" Estudiantes de Grado y Máster. Curso 2026/2027",
+        "descripcion": "Resolución del Vicerrectorado de Internacionalización, de 21 de diciembre de 2026, por la que se aprueba la Convocatoria de Becas Erasmus+ (Acción KA1) Movilidad de Prácticas \"SMT- Student Mobility for Traineeships\" Estudiantes de Grado y Máster. Curso 2026/2027.",
+        "fecha": "23/12/2026",
+        "tipo": "Becas",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
+        "id": "conv-2026-01419",
+        "numero": "2026/01419",
+        "titulo": "Reglamento 25/2022 de ingreso, promoción interna y provisión de puestos de trabajo del PTGAS de la Universidad de Córdoba. Modificación. Corrección de errores",
+        "descripcion": "Corrección de errores. Acuerdo de Consejo de Gobierno, en sesión ordinaria de 18 de diciembre de 2026, por el que se aprueba la modificación del Reglamento 25/2022, de Ingreso, Promoción Interna y Provisión de Puestos de trabajo del Personal Técnico, de Gestión y de Administración y Servicios de la Universidad de Córdoba.",
+        "fecha": "23/12/2026",
+        "tipo": "Normativa",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
+        "id": "conv-2026-01418",
+        "numero": "2026/01418",
+        "titulo": "Reglamento 20/2024 para la Solicitud y Gestión de Proyectos de I+D+i Académicos Internacionales. Modificación. Corrección de errores",
+        "descripcion": "Corrección de errores. Acuerdo de Consejo de Gobierno, en sesión ordinaria de 18 de diciembre de 2026, por el que se aprueba la modificación del Reglamento 20/2024, para la Solicitud y Gestión de Proyectos de I+D+i Académicos Internacionales.",
+        "fecha": "23/12/2026",
+        "tipo": "Proyectos",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
+        "id": "conv-2026-01417",
+        "numero": "2026/01417",
+        "titulo": "Premios Extraordinarios Fin de Grado. Curso 2025/2026",
+        "descripcion": "Acuerdo de Consejo de Gobierno, en sesión ordinaria de 18 de diciembre de 2026, por el que se aprueban los Premios Extraordinarios Fin de Grado. Curso 2025/2026.",
+        "fecha": "23/12/2026",
+        "tipo": "Normativa",
+        "estado": "Abierto",
+        "link": "https://sede.uco.es/bouco/"
+    },
+    {
         "id": "conv-2026-01415",
         "numero": "2026/01415",
         "titulo": "Calendario Académico Oficial de Grados, Másteres y Doctorado Curso 2027-2028",
@@ -446,56 +496,6 @@
         "descripcion": "Resolución de la Universidad de Córdoba, de 2 de diciembre de 2026, por la que se aprueba la relación definitiva de aspirantes admitidos y excluidos en la bolsa de trabajo de Profesor Sustituto. Código Bolsa BO262901, Área de Conocimiento Didáctica de la Matemática.",
         "fecha": "03/12/2026",
         "tipo": "Empleo",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01338",
-        "numero": "2026/01338",
-        "titulo": "Convocatoria de Profesorado Contratado 2/2023. Nueva propuesta definitiva para contratación. Área Ingeniería Eléctrica",
-        "descripcion": "Resolución de 2 de diciembre de 2026, de la Comisión de Contratación, por la que se hace pública nueva propuesta definitiva de contratación para la plaza de Profesor Ayudante Doctor. Código plaza C230236, Área de Conocimiento Ingeniería Eléctrica.",
-        "fecha": "03/12/2026",
-        "tipo": "Empleo",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01337",
-        "numero": "2026/01337",
-        "titulo": "Convocatoria Comisión de Servicios de PTGAS Funcionario. Conclusión del procedimiento. Código del puesto: RHPLRA01",
-        "descripcion": "Resolución de 2 de diciembre de 2026, de la Universidad de Córdoba, por la que se declara la conclusión del procedimiento de Comisión de Servicios. Código del puesto: RHPLRA01.",
-        "fecha": "03/12/2026",
-        "tipo": "Empleo",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01319",
-        "numero": "2026/01319",
-        "titulo": "Relación de Convenios aprobados, ratificados y suscritos con organismos/empresas para la realización de prácticas tuteladas del alumnado universitario",
-        "descripcion": "Relación de Convenios aprobados, ratificados y suscritos con organismos/empresas para la realización de prácticas tuteladas del alumnado universitario, en sesión ordinaria de Consejo de Gobierno, de 27 de noviembre de 2026.",
-        "fecha": "01/12/2026",
-        "tipo": "Convenio",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01318",
-        "numero": "2026/01318",
-        "titulo": "Reglamento Orgánico 3/2019 por el que se regula la Organización y Funcionamiento de la Facultad de Veterinaria de la Universidad de Córdoba. Modificación",
-        "descripcion": "Acuerdo de Consejo de Gobierno, en sesión ordinaria de 27 de noviembre de 2026, por el que se aprueba la modificación del artículo 33 del Reglamento Orgánico 3/2019, por el que se regula la Organización y Funcionamiento de la Facultad de Veterinaria de la Universidad de Córdoba.",
-        "fecha": "01/12/2026",
-        "tipo": "Normativa",
-        "estado": "Abierto",
-        "link": "https://sede.uco.es/bouco/"
-    },
-    {
-        "id": "conv-2026-01317",
-        "numero": "2026/01317",
-        "titulo": "Reglamento 30/2026 de Premios Extraordinarios Fin de Grado del Centro Universitario FISIDEC",
-        "descripcion": "Acuerdo de Consejo de Gobierno, en sesión ordinaria de 27 de noviembre de 2026, por el que se aprueba el Reglamento 30/2026, de Premios Extraordinarios Fin de Grado del Centro Universitario FISIDEC.",
-        "fecha": "01/12/2026",
-        "tipo": "Normativa",
         "estado": "Abierto",
         "link": "https://sede.uco.es/bouco/"
     }
